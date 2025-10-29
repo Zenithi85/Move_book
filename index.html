@@ -1,0 +1,393 @@
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #000;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #c80000, #ff1a1a);
+      padding: 1.5rem 0;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+
+    nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 2rem;
+    }
+
+    .logo {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #ffd700;
+    }
+
+    .mobile-menu {
+      display: none;
+      cursor: pointer;
+      font-size: 1.5rem;
+    }
+
+    main {
+      margin-top: 100px;
+      padding: 2rem;
+      max-width: 1200px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    section {
+      margin-bottom: 4rem;
+      padding: 2.5rem;
+      background: #111;
+      border-radius: 12px;
+      border: 1px solid #333;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.8rem;
+      margin-bottom: 1.5rem;
+      color: #ff1a1a;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    h2 {
+      color: #ff4d4d;
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #ff1a1a;
+      padding-bottom: 0.5rem;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    ul li {
+      margin: 0.8rem 0;
+      padding-left: 1.5rem;
+      position: relative;
+    }
+
+    ul li:before {
+      content: '▹';
+      color: #ffd700;
+      position: absolute;
+      left: 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 1.5rem;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 1.5rem;
+      border-radius: 10px;
+      border: 1px solid #333;
+    }
+
+    .card h3 {
+      color: #ffd700;
+      margin-bottom: 1rem;
+      font-size: 1.4rem;
+    }
+
+    .highlight {
+      background: #c80000;
+      color: #fff;
+      padding: 0.3rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      display: inline-block;
+      margin-top: 0.5rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #111;
+      color: #aaa;
+      font-size: 0.9rem;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #c80000;
+        padding: 1rem 0;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .mobile-menu {
+        display: block;
+      }
+
+      h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+
+    <section id="home">
+      <h1>Movebok</h1>
+      <p style="text-align:center; font-size:1.2rem; max-width:800px; margin:0 auto;">
+        A plataforma completa para <strong>filmes, séries, livros e audiolivros</strong>. Tudo em um só lugar, com sincronização entre dispositivos e experiência personalizada.
+      </p>
+    </section>
+
+    <section id="parcerias">
+      <h2>Parcerias Principais</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Filmes & Séries</h3>
+          <ul>
+            <li>Netflix</li>
+            <li>Amazon Prime Video</li>
+            <li>Disney+</li>
+            <li>HBO Max</li>
+            <li>Hulu</li>
+            <li>Apple TV+</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Livros & Audiolivros</h3>
+          <ul>
+            <li>Kindle</li>
+            <li>Google Play Books</li>
+            <li>Apple Books</li>
+            <li>Kobo</li>
+            <li>Moon+ Reader</li>
+            <li>Libby</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="atividades">
+      <h2>Atividades Principais</h2>
+      <ul>
+        <li>Streaming de filmes e séries em 4K, HDR, com legendas e dublagem</li>
+        <li>Download para visualização offline</li>
+        <li>Leitura de e-books e audiolivros</li>
+        <li>Modos de leitura personalizáveis (tema claro/escuro, fontes)</li>
+        <li>Sincronização de progresso entre dispositivos</li>
+      </ul>
+    </section>
+
+    <section id="recursos">
+      <h2>Recursos Principais</h2>
+      <ul>
+        <li>Interface unificada para filmes e livros</li>
+        <li>Suporte a controles de velocidade (audiolivros)</li>
+        <li>Busca e recomendações inteligentes</li>
+        <li>Biblioteca Pessoal ("Ler Depois", "Quero Assistir")</li>
+        <li>Upload de arquivos pessoais (ePub, PDF, MP3)</li>
+      </ul>
+    </section>
+
+    <section id="valor">
+      <h2>Propostas de Valor</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Experiência Tudo-em-Um</h3>
+          <p>Filmes, séries, livros e audiolivros em uma única plataforma.</p>
+        </div>
+        <div class="card">
+          <h3>Offline Completo</h3>
+          <p>Baixe filmes, séries, livros e audiolivros para usar sem internet.</p>
+        </div>
+        <div class="card">
+          <h3>Personalização Avançada</h3>
+          <p>Recomendações baseadas em hábitos de leitura e visualização.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="relacionamento">
+      <h2>Relacionamento com Cliente</h2>
+      <ul>
+        <li>Atendimento 24/7 via chat e e-mail</li>
+        <li>Comunidade integrada com resenhas e fóruns</li>
+        <li>Notificações personalizadas ("Baseado no seu histórico")</li>
+        <li>Programa de fidelidade com pontos por engajamento</li>
+      </ul>
+    </section>
+
+    <section id="canais">
+      <h2>Canais de Distribuição</h2>
+      <ul>
+        <li>Aplicativo nativo (iOS, Android, Apple TV, Fire TV)</li>
+        <li>Versão web responsiva</li>
+        <li>Extensão para Chrome e Safari</li>
+        <li>Lançamento com trial gratuito e integração com provedores</li>
+      </ul>
+    </section>
+
+    <section id="clientes">
+      <h2>Segmentos de Cliente</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Entusiastas de Entretenimento</h3>
+          <p>18-45 anos, consomem filmes, séries e livros regularmente.</p>
+        </div>
+        <div class="card">
+          <h3>Leitores Multiformato</h3>
+          <p>Preferem e-books, audiolivros e sincronização entre dispositivos.</p>
+        </div>
+        <div class="card">
+          <h3>Buscadores de Conveniência</h3>
+          <p>Querem uma única plataforma com recomendações inteligentes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="custo">
+      <h2>Estrutura de Custo</h2>
+      <ul>
+        <li>Licenciamento de conteúdo (filmes, séries, livros)</li>
+        <li>Infraestrutura de servidores e streaming</li>
+        <li>Desenvolvimento e manutenção do app</li>
+        <li>Marketing e aquisição de usuários</li>
+        <li>Suporte ao cliente e comunidade</li>
+      </ul>
+    </section>
+
+    <section id="receita">
+      <h2>Fontes de Receita</h2>
+      <ul>
+        <li>Assinatura mensal/anual (planos individual e familiar)</li>
+        <li>Modelo freemium com anúncios (versão gratuita)</li>
+        <li>Parcerias com editoras e estúdios</li>
+        <li>Venda de créditos para download offline</li>
+        <li>Anúncios segmentados (não-intrusivos)</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Movebok. Todos os direitos reservados. | Desenvolvido com base no BMC.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("active");
+    }
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+        if (window.innerWidth <= 768) {
+          document.getElementById("navLinks").classList.remove("active");
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Movebok - Filmes, Séries e Livros</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">BMC - <span style="color:#ffd700;">Movebok</span></div>
+      <div class="mobile-menu" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+      </div>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Início</a>
+        <a href="filmes.html">Filmes</a>
+        <a href="livros.html">Livros</a>
+        <div id="search-container">
+          <input type="text" id="search-input" placeholder="Buscar...">
+          <button id="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+        <button id="theme-toggle" onclick="toggleTheme()">☀️</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <h1 style="font-size: 3rem;">Bem-vindo ao Movebok</h1>
+    <p style="text-align:center; font-size:1.2rem; max-width:800px; margin:0 auto 2rem;">
+      Assista filmes, séries e leia livros e audiolivros em uma única plataforma com sincronização total.
+    </p>
+    
+    <a href="filmes.html" class="btn">
+      <i class="fas fa-play-circle"></i> Experimentar Agora
+    </a>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Movebok. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
